@@ -1,0 +1,34 @@
+{
+  "n": 154,
+  "rougeL": 0.2816335721555665,
+  "rougeL_coloquial": 0.28653857036904334,
+  "rougeL_no_coloquial": 0.2779548234954589,
+  "rougeL_typos": 0.27093450668676133,
+  "rougeL_sin_typos": 0.2844398844096794,
+  "brecha_coloquial": -0.00858374687358443,
+  "brecha_typos": 0.013505377722918044,
+  "tasa_datos_no_verificados": 0.09090909090909091,
+  "palabras_prom": 83.2012987012987,
+  "bertscore_f1": 0.7532910073732401,
+  "modelo": "Qwen/Qwen3-1.7B",
+  "commit": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "tipo": "qlora",
+  "filtrado": false,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "epochs": 2,
+  "lr": 0.0002,
+  "seed": 42
+}

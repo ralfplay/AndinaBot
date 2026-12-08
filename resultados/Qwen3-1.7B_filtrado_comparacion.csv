@@ -1,0 +1,11 @@
+,base,qlora,mejora
+rougeL,0.157,0.285,0.128
+bertscore_f1,0.688,0.754,0.066
+rougeL_coloquial,0.16,0.292,0.132
+rougeL_no_coloquial,0.155,0.281,0.126
+brecha_coloquial,-0.005,-0.011,-0.006
+rougeL_typos,0.144,0.284,0.14
+rougeL_sin_typos,0.16,0.286,0.126
+brecha_typos,0.016,0.002,-0.014
+tasa_datos_no_verificados,0.0,0.084,0.084
+palabras_prom,57.844,84.273,26.429

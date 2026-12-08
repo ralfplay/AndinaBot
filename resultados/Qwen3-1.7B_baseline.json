@@ -1,0 +1,16 @@
+{
+  "n": 154,
+  "rougeL": 0.15708062925900793,
+  "rougeL_coloquial": 0.16010997704575422,
+  "rougeL_no_coloquial": 0.15480861841894822,
+  "rougeL_typos": 0.14433850532791795,
+  "rougeL_sin_typos": 0.1604228256999496,
+  "brecha_coloquial": -0.005301358626806002,
+  "brecha_typos": 0.01608432037203164,
+  "tasa_datos_no_verificados": 0.0,
+  "palabras_prom": 57.84415584415584,
+  "bertscore_f1": 0.6875222124062575,
+  "modelo": "Qwen/Qwen3-1.7B",
+  "commit": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "tipo": "base_sin_ajustar"
+}

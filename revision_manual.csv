@@ -1,0 +1,142 @@
+intent,flags,instruction_es,response_es
+delete_account,BKLZ,cancelar en cuenta {{Account Category}},"Agradezco que hayas contactado para cancelar tu cuenta {{Account Category}}. Entiendo que ya no deseas continuar con esta suscripción y estoy aquí para ayudarte. Para cancelar tu cuenta {{Account Category}}, puedes seguir estos pasos:
+1. Inicie sesión en su cuenta en nuestro sitio web.
+2. Navegue a la configuración de la cuenta o página de suscripción.
+3. Busque la opción de cancelar o cancelar la suscripción de la cuenta {{Account Category}}.
+4. Siga las indicaciones o instrucciones proporcionadas en la página para completar el proceso de cancelación.
+Si usted encuentra cualquier dificultad o tiene más preguntas durante este proceso, por favor no dude en preguntar. Estoy comprometido a proporcionarle el apoyo que necesita."
+change_order,BCLZ,"Tengo que modificar la compra de {{Número de pedido}}, ayúdame","Entendemos que necesita modificar su compra con el número #{{Número de pedido}}. Le pedimos disculpas por cualquier inconveniente causado por la necesidad de modificación. Para asegurarnos de que abordamos este problema de forma rápida y precisa, ¿podría proporcionar más detalles sobre la modificación específica que desea hacer? Esta información nos ayudará a proporcionarle la mejor solución posible."
+check_payment_methods,BLQ,necesita ayuda para ver nuestros métodos de pago disponibles,"Estoy aquí para ayudarle a encontrar nuestros métodos de pago disponibles. Para acceder a esta información, puede visitar nuestro sitio web y navegar a la página ""Opciones de pago"" o ""Checkout"". En esta página, encontrará una lista detallada de los diferentes métodos de pago que aceptamos, incluyendo tarjetas de crédito/débito, PayPal, transferencias bancarias, Apple Pay y Google Wallet. Si tiene alguna pregunta específica o necesita más asistencia con cualquiera de estos métodos, por favor hágamelo saber. Estoy más que feliz de ayudarle a asegurarse de que tiene toda la información que necesita."
+set_up_shipping_address,BLQ,No sé lo que tengo que hacer para enviar mi dirección de entrega,"Me han informado de que no está seguro de los pasos necesarios para enviar su dirección de entrega, y estoy aquí para guiarlo. Para enviar su dirección de entrega con éxito, por favor siga estas instrucciones:
+
+1. Inicie sesión en su cuenta en nuestro sitio web o aplicación.
+2. Navegue a la sección ""Mi Cuenta"" o ""Perfil"".
+3. Busque la pestaña ""Direcciones de envío"" o similar.
+4. Haga clic en la opción para ""Añadir una nueva dirección"" o ""Editar direcciones de envío"".
+5. Rellene los detalles necesarios, incluyendo su dirección de entrega secundaria.
+6. Compruebe la exactitud de la información introducida.
+7. Guarde los cambios o haga clic en el botón ""Enviar"".
+
+Si usted encuentra cualquier dificultad o necesita más asistencia durante este proceso, por favor no dude en contactar. Estamos aquí para ayudar a asegurar que su dirección de entrega se envía con éxito."
+contact_human_agent,BIL,¿Cómo puedo hablar con un agente humano?,"Apreciamos su mensaje! Es claro para mí que usted está buscando hablar con un agente humano. Estoy aquí para ayudarle. Para conectarlo con la persona adecuada, ¿podría por favor proporcionar algunos detalles más sobre el problema que está enfrentando o la asistencia que necesita? Esto nos ayudará a dirigir su llamada al agente más apropiado que pueda proporcionarle el mejor apoyo posible. Su satisfacción es nuestra prioridad, y queremos asegurar que usted recibe la asistencia personalizada que merece. Por favor tome un momento para proporcionar una breve descripción de su consulta. Apreciamos su cooperación, y estamos seguros, estamos aquí para ayudarle en cada paso del camino."
+get_invoice,BIL,¿Dónde puedo descargar la factura #37777?,"¡Ah, la búsqueda desconcertante para descargar la factura extraordinaria con el majestuoso número {{Número de factura}}!Estoy encantado de ayudarle a desentrañar este enigma. Para descargar su factura, por favor siga estos sencillos pasos:
+
+1. Inicie sesión en su cuenta en nuestro sitio web.
+2. Navegue a la sección ""Billing"" o ""Invoices"".
+3. Busque la factura etiquetada con el número {{Número de factura}}.
+4. Haga clic en el botón ""Descargar"" al lado.
+5. La factura se guardará en su dispositivo para facilitar el acceso.
+
+Si usted encuentra cualquier dificultad o tiene cualquier otra pregunta, por favor no dude en dejarme saber. Estoy aquí para garantizar una experiencia de descarga de facturas sin problemas para usted!"
+delivery_period,BCILZ,"Quiero comprobar cuánto tiempo dura el envío, ¿cómo puedo hacerlo?","Comprendemos su interés por seguir el progreso y la hora estimada de llegada para su envío. Para proporcionarle una actualización precisa, le pedimos amablemente el {{Tracking Number}} o {{Número de pedido}} asociado con su envío. Una vez que tengamos esta información, podemos ayudarle rápidamente con el tiempo de entrega estimado. Gracias por su cooperación en ayudarnos a servirle mejor."
+track_refund,BILMQ,es posible ver si hay alguna actualización en mi reembolso,"Estoy recogiendo lo que usted está poniendo abajo, su deseo de comprobar para cualquier actualización en su reembolso. Tenga la seguridad de que voy a hacer mi mejor esfuerzo para ayudarle con esto. Para proporcionarle información precisa, ¿podría por favor proporcionarme su número de solicitud de reembolso o cualquier otro detalle relevante acerca de su reembolso? Esto me ayudará a acelerar el proceso y darle la información más actualizada. Gracias por su cooperación, y agradezco su paciencia."
+set_up_shipping_address,BLZ,Ayúdame a introducir una nueva dirección de envío,"Reconozco que usted está buscando ayuda para introducir una nueva dirección de envío. Permíteme guiarte a través del proceso paso a paso:
+
+1. Inicia sesión en tu cuenta.
+2. Navegue a la sección 'Envío' o 'Entrega'.
+3. Busque una opción para 'Añadir nueva dirección' o 'Editar direcciones de envío'.
+4. Rellene los detalles de su nueva dirección de envío, como calle, ciudad, estado y código postal.
+5. Verifique la exactitud de la información introducida para asegurar la entrega adecuada.
+6. Guarde los cambios para finalizar la adición de su nueva dirección de envío.
+
+Si encuentras alguna dificultad durante este proceso o tienes más preguntas, por favor no dudes en decírmelo. Estoy aquí para ayudarte en cada paso del camino."
+recover_password,BL,Ayúdame a recuperar el PIN de mi perfil de usuario,"¡Por supuesto! Estoy aquí para guiarte a través del proceso de recuperar el PIN para tu perfil de usuario. ¡Tengan la seguridad de que lo haremos volver a la pista en poco tiempo!
+
+Para recuperar su PIN, siga estos pasos:
+
+1. Diríjase a la página de inicio de sesión de nuestra plataforma.
+2. Busque la opción ""Olvidó el PIN"" y haga clic en ella.
+3. Se le pedirá que proporcione información sobre su cuenta, como su dirección de correo electrónico registrada o cualquier otro detalle que podamos necesitar para verificar su identidad.
+4. Una vez que haya enviado la información necesaria, nuestro sistema le enviará un correo electrónico con instrucciones sobre cómo restablecer su PIN. Asegúrese de mantener un ojo en su bandeja de entrada y también comprobar su carpeta de spam o basura, por si acaso.
+5. Siga las instrucciones en el correo electrónico y crear un nuevo PIN que usted recordará fácilmente, pero también es seguro.
+
+Si usted encuentra cualquier dificultad o tiene más preguntas durante el proceso, por favor no dude en ponerse en contacto. Estamos aquí para ayudarle en cada paso del camino!"""
+payment_issue,BL,No sé qué tengo que hacer para notificar un error de pago.,"Entendemos que no está seguro de los pasos a seguir cuando nos notifique un error de pago. Tenga la seguridad de que estamos aquí para guiarlo a través del proceso sin problemas. Para informar de un error de pago, puede contactar con nuestro equipo de soporte especializado por teléfono, correo electrónico o chat en vivo. Le ayudarán a reunir los detalles necesarios sobre el error e iniciar la investigación rápidamente. Recuerde, nuestro objetivo es asegurar que sus preocupaciones de pago se resuelvan lo más rápidamente posible. Gracias por traer esto a nuestra atención, y apreciamos su paciencia mientras trabajamos hacia una solución."
+get_invoice,BLQ,No sé lo que tengo que hacer para descargar la factura #85632,"Estoy claramente consciente de su frustración y confusión con respecto a la descarga de la factura con el número #{{Número de factura}}. Permíteme guiarte a través del proceso. Para descargar la factura, puedes iniciar sesión en tu cuenta en nuestro sitio web y navegar a la sección de facturación. Allí, usted debe ser capaz de encontrar la opción de descargar la factura introduciendo el número de factura o seleccionando la factura correspondiente. Si usted encuentra cualquier dificultad o tiene alguna otra pregunta, por favor no dude en dejarme saber. Estoy aquí para ayudarle en cada paso del camino."
+review,BILQ,¿Qué tengo que hacer para enviar algunos comentarios,"¡Agradecemos enormemente su interés en proporcionar comentarios! Para enviarnos sus valiosas ideas, puede seguir unos sencillos pasos. En primer lugar, navegue a nuestro sitio web y localice la sección ""Contáctenos"" o ""Retroalimentación"". Haga clic en la opción respectiva, y se le dirigirá a un formulario o una página donde podrá completar sus datos de retroalimentación. Asegúrese de incluir información específica sobre su experiencia, como la fecha de la interacción o cualquier persona involucrada. Si prefiere proporcionar comentarios por teléfono, nuestro equipo de atención al cliente siempre está disponible para escuchar. Pueden guiarlo a través del proceso y tomar nota de sus comentarios. Estamos ansiosos de escucharle y apreciar su contribución a nuestros esfuerzos de mejora continua."
+track_order,BK,orden de pista {{Número de pedido}},"¡Gracias por contactar! Estoy aquí para ayudarle a rastrear el pedido con el número {{Número de pedido}}. Para comprobar el estado actual, por favor visite la sección '{{Order Tracking}}' en nuestro sitio web. Allí, usted encontrará la información más actualizada sobre el estado de su pedido. Si usted tiene cualquier otra pregunta o necesita ayuda con cualquier otra cosa, no dude en preguntar. Estoy dedicado a proporcionarle una experiencia sin problemas!"
+newsletter_subscription,BILQ,ya tienes boletín de noticias,"Tenemos un boletín de noticias al que puedo ayudarte a suscribirte. Nuestro boletín de noticias está lleno de contenido valioso, actualizaciones y ofertas exclusivas. Para ayudarte mejor, ¿podrías por favor proporcionarme tu dirección de correo electrónico? De esta manera, puedo asegurarte que recibas nuestro boletín de noticias directamente en tu bandeja de entrada. Valoramos tu privacidad, y puedes confiar en nosotros para manejar tu dirección de correo electrónico de forma segura."
+switch_account,BCLPQ,Me gustaría usar el perfil premium que necesito asistencia.,"Ciertamente! Admiro su elección para utilizar las características sobresalientes de nuestro perfil premium. Permíteme ser su guía en este viaje:
+
+1. Acceda a su cuenta: Comience por iniciar sesión en nuestra plataforma.
+2. Navegue a su perfil: Una vez que haya iniciado sesión con éxito, vaya a la configuración de su cuenta o sección de perfil.
+3. Opciones de actualización: Busque una opción denominada ""Actualización"" o ""Tipo de cuenta de conmutación"".
+4. Seleccione Perfil {{Account Category}}: Elija la opción ""Perfil {{Account Category}}"" de las opciones disponibles.
+5. Siga las Prompts: Siga las instrucciones en pantalla para completar el proceso de actualización.
+
+Si encuentra algún obstáculo en el camino o tiene preguntas adicionales, no dude en ponerse en contacto. Valoramos profundamente su decisión de actualizar y estamos comprometidos a garantizar una experiencia sin problemas. Prepárese para desbloquear una multitud de beneficios con nuestro perfil premium!"
+track_order,BIL,¿Dónde puedo comprobar el estado actual del orden {{Número de pedido}}?,"Me alegro de que nos contactara! Estoy claramente consciente de que le gustaría saber dónde puede comprobar el estado actual de su pedido con el número de pedido {{Número de pedido}}. Para ello, puede visitar la sección ""{{Order Status}}"" en nuestro sitio web. Esta página le proporcionará actualizaciones en tiempo real sobre el estado de su pedido, incluyendo información sobre cuándo fue enviado y su fecha de entrega estimada. Si tiene alguna otra pregunta o necesita más asistencia, por favor no dude en avisarme. Estoy aquí para ayudar!"
+cancel_order,BCELMV,"He comprado algunos artículos, cancelar orden {{Número de pedido}}","Estoy claramente consciente de la importancia de cancelar su compra con el número de pedido {{Número de pedido}} para usted. Tenga la seguridad de que estoy aquí para ayudarle en este proceso. Vamos a pasar por los pasos necesarios juntos:
+
+1. **Acceda a Su Cuenta**: Comience iniciando sesión en su {{Online Company Portal Info}} usando sus credenciales registradas.
+2. **Navigate to Order History**: Una vez conectado, busque la sección '{{Online Order Interaction}}' o '{{Online Order Interaction}}'. Debe contener una lista de sus compras recientes.
+3. ** Localizar la Compra Específica**: Escanee la lista para el pedido con el número {{Número de pedido}}. Haga clic en ella para acceder a los detalles del pedido.
+4. **Iniciar cancelación**: Dentro de la página de detalles del pedido, usted debe ver una opción a '{{Online Order Interaction}}' o similar. Por favor haga clic en ella para proceder.
+5. **Confirmar Cancelación**: El sistema puede solicitar una confirmación para asegurar su intención. Por favor, siga las indicaciones y proporcione cualquier comentario si lo solicita.
+
+Si encuentra algún desafío o tiene más preguntas, por favor no dude en contactar. Nuestro equipo está disponible durante {{Horario de atención}} en {{Teléfono de atención}} o a través del Chat en vivo en nuestro sitio web en {{Sitio web}}. Recuerde, estamos aquí para hacer este proceso de cancelación lo más sin problemas posible para usted."""
+change_order,BLQZ,wana orden correcta {{Número de pedido}},"Apreciamos que se ponga en contacto con nosotros en relación con la necesidad de corregir el número de pedido {{Número de pedido}}. Entendemos la importancia de asegurar que su pedido sea exacto y cumpla con sus expectativas. Para ayudarle con las correcciones necesarias, ¿podría por favor proporcionarnos más detalles sobre los cambios específicos que desea realizar? Su satisfacción es nuestra máxima prioridad, y estamos aquí para ayudar a resolver cualquier preocupación que pueda tener."
+check_invoice,BILZ,¿Cómo puedo parecer enemigo de mi factura de {{Nombre}}?,"Estoy en la misma longitud de onda, su preocupación por encontrar la factura de {{Nombre}}. Para localizar la factura, puede seguir estos pasos:
+
+1. Inicie sesión en su cuenta en nuestro sitio web.
+2. Navegue a la sección ""facturas"" o ""facturas"".
+3. Utilice los filtros de búsqueda para especificar el rango de fechas o cualquier otro detalle relevante.
+4. Busque la factura relacionada con {{Nombre}} mediante referencias cruzadas al nombre del cliente o número de factura.
+5. Una vez que localice la factura, puede ver, descargar o imprimirla para su referencia.
+
+Si encuentras alguna dificultad durante este proceso o tienes alguna pregunta específica, siéntete libre de decírmelo. Estoy aquí para ayudarte en cada paso."
+check_payment_methods,BLQ,Necesito ayuda para ver nuestros métodos de pago disponibles,"Gracias por su mensaje a nosotros para ayuda en la verificación de nuestros métodos de pago disponibles. Entiendo que tener una variedad de opciones de pago es crucial para nuestros clientes. Para ver la lista completa de nuestros métodos de pago, por favor visite nuestro sitio web y navegue a la sección ""Métodos de pago"". Proporciona una visión completa de los diferentes métodos que aceptamos, incluyendo tarjetas de crédito / débito, PayPal, transferencias bancarias, Apple Pay, y Google Wallet. Si usted tiene cualquier otra pregunta o necesita asistencia con cualquier método de pago específico, por favor no dude en preguntar. Estamos aquí para ayudarle en cada paso del camino!"
+check_refund_policy,BLZ,ver en whnich situaciones puedo pedir mi dinero de vuelta,"De hecho! Entiendo completamente su curiosidad acerca de las situaciones en las que usted puede solicitar un reembolso. Aquí hay algunos escenarios comunes en los que usted puede ser elegible para un reembolso:
+
+1. **Insatisfacción producto/servicio:** Si usted encuentra que el producto o servicio no cumple con sus expectativas o no funciona como se anunció, usted puede solicitar un reembolso.
+
+2. **No entrega de mercancías:** Si no ha recibido las mercancías que ha pedido dentro del plazo especificado o si el paquete se pierde durante el tránsito, usted puede calificar para un reembolso.
+
+3. **Cancelación dentro del Período Permitido:** Si cambia de opinión sobre una compra y la cancela dentro de la ventana de cancelación especificada, debe poder solicitar un reembolso.
+
+4. ** Cargos no autorizados:** Si nota cargos no autorizados en su cuenta, tenga la seguridad de que nos tomamos en serio estos asuntos. Contacte con nuestro servicio de atención al cliente, y le ayudarán a resolver el problema y recuperar sus fondos.
+
+5. **Defecto de producto/servicio:** En el caso de que el producto o servicio que reciba sea defectuoso o no funcione correctamente, normalmente puede solicitar un reembolso.
+
+Es importante tener en cuenta que estas son situaciones generales, y las políticas específicas de reembolso pueden variar dependiendo del producto, servicio o proveedor. Recomiendo revisar los términos y condiciones de su compra o contactar con nuestro servicio de atención al cliente para obtener información detallada sobre nuestra política de reembolso.
+
+Si usted tiene alguna preocupación específica o desea más información sobre un orden o situación en particular, por favor proveame con los detalles relevantes, y estaré encantado de ayudarle más."
+change_shipping_address,BLQ,necesidad de actualizar mi dirección,"Puedo ayudarle a modificar su dirección de envío. Por favor, siga los siguientes pasos para actualizarlo:
+
+1. Inicie sesión en su cuenta en nuestro sitio web.
+2. Navegue a la sección ""Mi Cuenta"" o ""Configuración"".
+3. Encuentre la opción de editar su dirección de envío y haga clic en ella.
+4. Introduzca los detalles de la nueva dirección con precisión.
+5. Guardar los cambios.
+6. Compruebe la dirección actualizada para asegurarse de que es correcta.
+
+Si encuentra alguna dificultad o tiene más preguntas, no dude en ponerse en contacto con nuestro equipo de atención al cliente. ¡Estamos aquí para ayudarle!"
+recover_password,BELNQZ,No puedo recuperar el passqord de mi perfil,"¡Oh no! Entiendo completamente su frustración por no poder recuperar la contraseña de su perfil. No se preocupe, estoy aquí para ayudarle en cada paso del camino. Procedamos con estos pasos para recuperar su contraseña:
+
+1. Comience visitando la página de inicio de sesión de nuestra plataforma.
+2. Busque la opción ""Olvidó la contraseña"" y haga clic en ella.
+3. Siga las instrucciones proporcionadas para introducir su dirección de correo electrónico asociada con su perfil.
+4. Mantenga un ojo en su bandeja de entrada para un correo electrónico que contiene instrucciones detalladas para restablecer su contraseña. Si no lo ve, no se olvide de revisar su carpeta de spam o basura.
+5. Una vez que reciba el correo electrónico, siga cuidadosamente los pasos descritos para restablecer su contraseña y recuperar el acceso a su perfil.
+
+Si usted encuentra cualquier dificultad o si usted necesita más asistencia, por favor no dude en ponerse en contacto conmigo. Estoy aquí para asegurar un proceso de recuperación de contraseña suave y exitoso para usted."
+delete_account,BLZ,No sé qué hacer para eliminar una cuenta {{Account Category}},"Me alegra que nos contactaras para eliminar tu cuenta {{Account Category}}. Entiendo que no estás seguro del proceso, y estoy aquí para ayudarte. Para eliminar tu cuenta {{Account Category}}, puedes seguir estos pasos:
+
+1. Inicie sesión en su cuenta en nuestro sitio web o aplicación móvil.
+2. Vaya a la sección ""Configuración de cuentas"" o ""Perfil"".
+3. Busque la pestaña ""Suscripción"" o ""Miembro"".
+4. Localice la opción ""Cancelar"" o ""Quitar"" su cuenta {{Account Category}}.
+5. Siga las indicaciones o instrucciones proporcionadas para completar la cancelación.
+
+Si usted encuentra cualquier dificultad o tiene cualquier otra pregunta durante el proceso, por favor hágamelo saber. Estaré encantado de guiarlo a través de él. Apreciamos su comprensión y esperamos ayudarle de la mejor manera posible."
+change_order,BLQ,Necesito ayuda para cambiar algo de compra {{Número de pedido}},"He notado que necesita ayuda para intercambiar un artículo en su compra con el número {{Número de pedido}}. Estamos aquí para ayudarle a hacer los cambios necesarios. Para continuar con el intercambio, ¿podría proporcionar los detalles del artículo que desea intercambiar y el artículo de reemplazo que desea incluir? Esto nos ayudará a procesar su solicitud de forma precisa y eficiente. Gracias por trabajar con nosotros para garantizar su completa satisfacción."
+track_order,BCIL,"Tengo que ver el estado de la compra {{Número de pedido}}, ¿cómo puedo hacerlo?","Aprecio su enfoque proactivo para mantenerse informado sobre su compra! Para comprobar el estado de la compra {{Número de pedido}}, puede seguir estos pasos:
+1. Visite nuestro sitio web e inicie sesión en su cuenta.
+2. Navegue a la sección ""Historia del pedido"".
+3. Busque la compra específica con el número de compra {{Número de pedido}}.
+4. Haga clic en los detalles de la compra para ver el estado actual.
+
+Si usted encuentra cualquier dificultad o tiene alguna pregunta adicional, por favor no dude en ponerse en contacto. Estoy aquí para guiarle en cada paso del camino. Recuerde, su satisfacción es nuestra máxima prioridad!"
+delivery_options,BLMQ,No sé cómo puedo comprobar qué métodos de entrega tengo,"No se preocupe, estoy aquí para ayudarle a revisar los métodos de entrega disponibles. Para averiguar qué opciones de entrega están disponibles para usted, simplemente visite nuestro sitio web y navegue a la página de compra. Durante el proceso de compra, usted será capaz de ver y seleccionar entre los diferentes métodos de entrega que ofrecemos. Si usted tiene algún problema o necesita más asistencia, no dude en contactar con nuestro equipo de atención al cliente, y estarán más que felices de guiarlo a través del proceso. Queremos asegurarnos de que tiene una experiencia perfecta y conveniente explorando nuestras opciones de entrega, así que no dude en pedir ayuda a lo largo del camino!"
+place_order,BCLMQZ,Tengo que adquirir artículos sme me ayudan,"¡Aprecio su interés en adquirir algunos artículos! Estoy aquí para proporcionarle la asistencia necesaria. Para iniciar el proceso, ¿podría por favor dejarme saber los artículos específicos que está buscando adquirir? Una vez que tenga esa información, puedo guiarle a través de los pasos para hacer su compra suave y sin problemas."
+review,BCL,"Tengo que dejar una reseña sobre su empresa, ayúdame","Estoy en ello! Estoy aquí para guiarte a través del proceso de dejar una revisión para nuestra empresa. Compartir tus comentarios es muy apreciado y juega un papel vital para que podamos mejorar constantemente. Para empezar, ¿podrías por favor decirme qué aspecto específico de nuestra empresa te gustaría revisar? Podrían ser nuestros productos, servicio al cliente, experiencia en el sitio web, o cualquier otra área de interés para ti. Una vez que tenga más detalles, seré capaz de proporcionarte la asistencia necesaria para dejar una revisión detallada y valiosa."
